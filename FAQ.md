@@ -1,7 +1,7 @@
 **Can I add optifine?**
 No in most cases it will make performance worst, the pack is already as optimized as it can be (unless there are niche optimizers I don't know)
 
-**Will mekanism be added? **
+**Will mekanism be added?**
 Nope! Used to be in the pack, but I didn't like the way it fit with other mods. And mekanism power gen is just overused... 
 
 **What about quark?**
