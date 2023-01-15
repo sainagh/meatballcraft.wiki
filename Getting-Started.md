@@ -1,5 +1,5 @@
 New world, what do?
-1. Hostile mobs, especially if you spawn in the wrong biome, can get pretty intense, so get some wood, and build a shelter for the night
+1. Hostile mobs, especially if you spawn in the wrong biome, can get pretty intense, so get some wood, and build a shelter for the night, this early there is no reason to be out, unless you need to craft some things in particular
 2. Mine for materials, it will be a good way to gear up
 3. Start following the dimensional ascension quest tab, and get settled with tinker, that's how you ore double at this stage
 4. Gear up, mobs are a good source of misc stuff, so it's a good idea to go kill some things. Personally I like bedrock armor with divinerpg tinker weapons, cuz it's just mining, but there are a lot of viable ways. Other goodies can be found in the personal augmentation quest tab
