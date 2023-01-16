@@ -14,6 +14,7 @@ This what to expect in the future!
 * All (most) of the planned quests in the pack are already here, but a lot of the text is still missing
 * More items will receive red tooltips giving tips and advice
 * Quests will get more useful tips too
+* Lore will slowly get added and polished
 
 **Chapter 10**
 * For the truly insane! Chapter 10 will take you through RFTools dimensions, and provide automation challenges for those that truly don't value their mental well-being...
