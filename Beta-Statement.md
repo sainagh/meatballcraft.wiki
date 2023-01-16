@@ -1,4 +1,4 @@
-Meatballcraft is in beta, meaning that the game is not done yet!
+Meatballcraft is in beta, meaning that the game is not done yet! \n
 This what to expect!
 
 **Balancing**
