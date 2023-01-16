@@ -17,4 +17,4 @@ This what to expect in the future!
 * Lore will slowly get added and polished
 
 **Chapter 10**
-* For the truly insane! Chapter 10 will take you through RFTools dimensions, and provide automation challenges for those that truly don't value their mental well-being...
+* For the truly insane! Chapter 10 will take you through RFTools dimensions, and provide automation challenges at the limit of modded complexity!
