@@ -16,5 +16,8 @@ This what to expect in the future!
 * Quests will get more useful tips too
 * Lore will slowly get added and polished
 
+**Quest Rewards**
+* Yup, still gotta add those!
+
 **Chapter 10**
 * For the truly insane! Chapter 10 will take you through RFTools dimensions, and provide automation challenges at the limit of modded complexity!
