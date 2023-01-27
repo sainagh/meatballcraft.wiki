@@ -1,3 +1,6 @@
+**I can't enter the nether!**
+Craft and use the alien material manual, and follow the questbook ;)
+
 **Can I add optifine?**
 No in most cases it will make performance worst, the pack is already as optimized as it can be (unless there are niche optimizers I don't know)
 
