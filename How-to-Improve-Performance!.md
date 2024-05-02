@@ -45,5 +45,8 @@ Thanks to thermonuclear_minecraft_engineer for making this possible and to puddi
 8. Allocate 9000 MB for both memory settings
 9. Set Java Arguments to `-XX:+UseZGC -XX:+ZGenerational`
 10. Launch CleanroomMMC* instance once, and close it
-11. Transfer the minecraft/ folder from Meatballcraft to .minecraft/ in CleanroomMMC, consider using [Link Shell Extension](https://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html) for a "Junction".
+11. Transfer the minecraft/ folder from Meatballcraft to .minecraft/ in CleanroomMMC, consider using [Link Shell Extension](https://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html) for a "Junction"
+12. config/forge_early.cfg ➜ set `INPUT_SCROLL_SPEED` to 120
+13. Disable !mixinbooter,  and configanytime mods if present (remove them from mods folder)
+14. Add the [Scalar mod](https://github.com/CleanroomMC/Scalar/releases/tag/2.11.1)
 
