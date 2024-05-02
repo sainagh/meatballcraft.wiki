@@ -23,20 +23,9 @@ NOTE: Curseforge applies JVM arguments to all modpacks, in some cases it can mak
 ### Option 2 (better on some computers)
 `-XX:+UnlockExperimentalVMOptions -XX:+UnlockDiagnosticVMOptions -XX:+AlwaysActAsServerClassMachine -XX:+AlwaysPreTouch -XX:+AggressiveOpts -XX:MaxInlineLevel=15 -XX:MaxVectorSize=32 -XX:+UseCompressedOops -XX:ThreadPriorityPolicy=1 -XX:AllocatePrefetchStyle=3 -XX:+UseNUMA -XX:NmethodSweepActivity=1 -XX:ReservedCodeCacheSize=300M -XX:-DontCompileHugeMethods -XX:MaxNodeLimit=240000 -XX:NodeLimitFudgeFactor=8000 -XX:+UseFPUForSpilling -XX:+UseStringDeduplication -XX:+UseG1GC -XX:MaxGCPauseMillis=37 -XX:G1HeapRegionSize=32M -XX:G1NewSizePercent=23 -XX:G1MaxNewSizePercent=40 -XX:G1ReservePercent=20 -XX:SurvivorRatio=16 -XX:G1MixedGCCountTarget=3 -XX:G1MixedGCLiveThresholdPercent=90 -XX:InitiatingHeapOccupancyPercent=10 -XX:MaxTenuringThreshold=2 -XX:G1RSetUpdatingPauseTimePercent=0 -XX:G1SATBBufferEnqueueingThresholdPercent=30 -XX:G1ConcMarkStepDurationMillis=5.0 -XX:G1ConcRSHotCardLimit=16 -XX:G1ConcRefinementServiceIntervalMillis=150 -XX:GCTimeRatio=99 -XX:+ExplicitGCInvokesConcurrent`
 
-# Method 2: External Performance Mods [EASY]
 
-There are mods that, for a variety of reasons, I cannot include in the pack by default.
-You can add them yourself, and you should see a big performance boost!
 
-NOTE: optifine WILL NOT help, and it will make performance worse
-
-## Vintagium
-
-Vintagium is a forked version of Sodium for 1.12. It will highly increase FPS. Maybe one day it will be part of the pack by default, but at the moment it has to downloaded from GitHub.
-
-https://github.com/Asek3/sodium-1.12
-
-# Method 3: Upgrade to Java 22 [a bit harder]
+# Method 2: Upgrade to Java 22 [a bit harder]
 
 Minecraft 1.12 runs on Java 8, which is old and slow. Upgrading to Java 22 makes it possible to get much faster loading times (almost twice as fast) and better FPS!
 
@@ -56,7 +45,7 @@ Thanks to thermonuclear_minecraft_engineer for making this possible and to puddi
 12. config/forge_early.cfg ➜ set `INPUT_SCROLL_SPEED` to 120
 13. Disable !mixinbooter,  and configanytime mods if present (remove them from mods folder)
 14. Add the [Scalar mod](https://github.com/CleanroomMC/Scalar/releases/tag/2.11.1)
-15. [Optional] Change JVM arguments to the ones at the bottom of the page
+15. [Optional] Allocate 10 GB for both memory settings, and change JVM arguments to the ones at the bottom of the page
 16. [Optional] Change your video settings after first launch: Fancy graphics. 4 mipmap. no clouds
 
 ## JVM Arguments
