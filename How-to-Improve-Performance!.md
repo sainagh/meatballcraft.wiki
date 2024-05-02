@@ -4,11 +4,18 @@ JVM (Java Virtual Machine) arguments are 'Java settings' that can be added to ma
 
 ## For CurseForge
 NOTE: Curseforge applies JVM arguments to all modpacks, in some cases it can make other packs run worse, or not run at all.
-1. Go to Settings (bottom left of CurseForge menu)
-2. Game Specific > Minecraft
+1. Go to 'Settings' (bottom left of CurseForge menu)
+2. 'Game Specific' > 'Minecraft' 
 3. Scroll all the way to the bottom
-4. Set 'allocated memory' between 8 GB and 10 GB
-5. Copy and paste the arguments from this page (Option 1 or Option 2) to the 'additional arguments' field
+4. Set 'Allocated Memory' between 8 GB and 10 GB
+5. Copy and paste the arguments from this page (Option 1 or Option 2) into the 'Additional Arguments' field
+
+## For Prism
+1. Go to 'Settings'
+2. Go to 'Java'
+3. Set 'Maximum Memory Allocation' between 8 GB and 10 GB
+4. Copy and paste the arguments from this page (Option 1 or Option 2) into the 'JVM Arguments' field
+
 
 ## JVM Arguments
 ### Option 1
