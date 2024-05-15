@@ -44,9 +44,8 @@ Thanks to thermonuclear_minecraft_engineer for making this possible and to puddi
 11. Transfer the content of Meatballcraft's .minecraft folder to cleanroom's .mincraft folder, consider using [Link Shell Extension](https://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html) for a "Junction"
 12. config/forge_early.cfg ➜ set `INPUT_SCROLL_SPEED` to 120
 13. Disable !mixinbooter,  and configanytime mods if present (remove them from mods folder)
-14. Add the [Scalar mod](https://github.com/CleanroomMC/Scalar/releases/tag/2.11.1)
-15. [Optional] Change JVM arguments to the ones at the bottom of the page
-16. [Optional] Change your video settings after first launch: Fancy graphics. 4 mipmap. no clouds
+14. [Optional] Change JVM arguments to the ones at the bottom of the page
+15. [Optional] Change your video settings after first launch: Fancy graphics. 4 mipmap. no clouds
 
 ## Java 22 JVM Arguments
 ### Option 1
