@@ -25,7 +25,7 @@ NOTE: Curseforge applies JVM arguments to all modpacks, in some cases it can mak
 
 
 
-# Method 2: Upgrade to Java 22 [a bit harder]
+# Method 2: Upgrade to Java 22 [a bit harder] [only from beta-0.16.2 onwards]
 
 Minecraft 1.12 runs on Java 8, which is old and slow. Upgrading to Java 22 makes it possible to get much faster loading times (almost twice as fast) and better FPS!
 
