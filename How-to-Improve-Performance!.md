@@ -35,7 +35,7 @@ Thanks to thermonuclear_minecraft_engineer for making this possible and to puddi
 2. Download and install Meatballcraft using Prism
 3. Launch the pack till main menu, and close it
 4. Install Java 22 from this [link](https://www.azul.com/downloads/?package=jdk#zulu) (make sure you pick the right operating system) 
-5. Download this build of [Cleanroom MMC](https://github.com/CleanroomMC/Cleanroom/releases)
+5. Download this build of [Cleanroom MMC](https://github.com/CleanroomMC/CleanroomMMC/actions/runs/9114304301)
 6. In Prism, 'Add Instance' ➜ 'Import' ➜ Cleanroom_MMC.zip
 7. Edit the instance ➜ 'Settings' ➜ 'Java Installation' ➜ set to your Java 22 path (/bin/javaw.exe).
 8. Allocate 9000 MB for both memory settings
