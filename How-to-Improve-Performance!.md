@@ -71,4 +71,5 @@ These instructions are still being tested, please provide feedback for unclear t
 4. Download the [Cleanroom MMC installer for server](https://github.com/CleanroomMC/Cleanroom/releases/download/0.2.1-alpha/cleanroom-0.2.1-alpha-installer.jar)
 5. Run the .jar program, select `install server`, select server files directory
 6. Paste `forge_early.cfg` from your client to the server config folder
-7. Start the server using the designated startup file (make sure you select the right location for java 22)
+7.Open `settings.cfg` and select the right location for java 22
+8. Start the server using the designated startup file  
