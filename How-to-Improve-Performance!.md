@@ -42,7 +42,7 @@ Thanks to thermonuclear_minecraft_engineer for making this possible and to puddi
 9. Set Java Arguments to `-XX:+UseZGC -XX:+ZGenerational`
 10. Launch CleanroomMMC* instance once, and close it
 11. Transfer the content of Meatballcraft's .minecraft folder to cleanroom's .mincraft folder, consider using [Link Shell Extension](https://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html) for a "Junction"
-12. config/forge_early.cfg ➜ set `INPUT_SCROLL_SPEED` to 120
+12. `config/forge_early.cfg` ➜ set `INPUT_SCROLL_SPEED` to 120
 13. Disable !mixinbooter,  and configanytime mods if present (remove them from mods folder)
 14. [Optional] Change JVM arguments to the ones at the bottom of the page
 15. [Optional] Change your video settings after first launch: Fancy graphics. 4 mipmap. no clouds
@@ -60,10 +60,13 @@ Java 22 servers can be accessed using Java 8 clients, but Java 22 clients cannot
 These instructions are still being tested, please provide feedback for unclear things if you try them out!
 
 1. Install a java 22 client, you will need some files from there
-2. Download the server files from CurseForge
+2. Download the server files from CurseForge and extract the .zip in the desired folder
 3. Delete the following files and folders:
 * `libraries` folder
 * `forge-1.12.2-14.23.5.2860.jar` file
 * `minecraft_server.1.12.2.jar`
-3. Disable !mixinbooter,  and configanytime mods if present (remove them from mods folder)
-4. Download the [Cleanroom MCC installer for server](https://github.com/CleanroomMC/Cleanroom/releases/download/0.2.1-alpha/cleanroom-0.2.1-alpha-installer.jar)
+3. Delete !mixinbooter,  and configanytime mods if present
+4. Download the [Cleanroom MMC installer for server](https://github.com/CleanroomMC/Cleanroom/releases/download/0.2.1-alpha/cleanroom-0.2.1-alpha-installer.jar)
+5. Run the .jar program, select `install server`, select server files directory
+6. Paste `forge_early.cfg` from your client to the server config folder
+7. Start the server using the designated startup file (make sure you select the right location for java 22)
