@@ -66,4 +66,4 @@ These instructions are still being tested, please provide feedback for unclear t
 * `forge-1.12.2-14.23.5.2860.jar` file
 * `minecraft_server.1.12.2.jar`
 3. Disable !mixinbooter,  and configanytime mods if present (remove them from mods folder)
-4. 
+4. Download the [Cleanroom MCC installer for server](https://github.com/CleanroomMC/Cleanroom/releases/download/0.2.1-alpha/cleanroom-0.2.1-alpha-installer.jar)
