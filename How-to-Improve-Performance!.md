@@ -1,4 +1,4 @@
-# Method 1: JVM Arguments [EASY]
+# JVM Arguments [EASY]
 
 JVM (Java Virtual Machine) arguments are 'Java settings' that can be added to make Meatballcraft run smoother!
 
@@ -25,7 +25,7 @@ NOTE: Curseforge applies JVM arguments to all modpacks, in some cases it can mak
 
 
 
-# Method 2: Upgrade to Java 22 [a bit harder] [only from beta-0.16.2 onwards]
+# Upgrade to Java 22 [a bit harder] [only from beta-0.16.2 onwards]
 
 Minecraft 1.12 runs on Java 8, which is old and slow. Upgrading to Java 22 makes it possible to get much faster loading times (almost twice as fast) and better FPS!
 
@@ -53,3 +53,12 @@ Thanks to thermonuclear_minecraft_engineer for making this possible and to puddi
 ### Option 2
 -XX:+UnlockExperimentalVMOptions -XX:+UnlockDiagnosticVMOptions -XX:+AlwaysActAsServerClassMachine -XX:+AlwaysPreTouch -XX:+DisableExplicitGC -XX:NmethodSweepActivity=1 -XX:ReservedCodeCacheSize=400M -XX:NonNMethodCodeHeapSize=12M -XX:ProfiledCodeHeapSize=194M -XX:NonProfiledCodeHeapSize=194M -XX:-DontCompileHugeMethods -XX:MaxNodeLimit=240000 -XX:NodeLimitFudgeFactor=8000 -XX:+UseVectorCmov -XX:+PerfDisableSharedMem -XX:+UseFastUnorderedTimeStamps -XX:+UseCriticalJavaThreadPriority -XX:ThreadPriorityPolicy=1 -XX:+UseZGC -XX:AllocatePrefetchStyle=1 -XX:+ZGenerational
 
+# Upgrade Server to Java 22 
+
+Java 22 servers can be accessed using Java 8 clients, but Java 22 clients cannot access Java 8 servers.
+
+These instructions are still being tested, please provide feedback for unclear things if you try them out!
+
+1. Download the server files from CurseForge
+2. Delete the following files and folders:
+> ggggg
