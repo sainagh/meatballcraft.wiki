@@ -31,8 +31,7 @@ Minecraft 1.12 runs on Java 8, which is old and slow. Upgrading to Java 22 makes
 
 Thanks to thermonuclear_minecraft_engineer for making this possible and to puddinpopper for testing out and fine-tuning these instructions!
 
-1. Install [Prism Launcher](https://prismlauncher.org/)
-1.a NOTE: make sure you are using Java x64, Java x32 will error out with Prism
+1. Install [Prism Launcher](https://prismlauncher.org/) [NOTE: make sure you are using Java x64, Java x32 will error out as a JVM issue with Prism]
 2. Download and install Meatballcraft using Prism
 3. Launch the pack till main menu, and close it
 4. Install Java 22 from this [link](https://www.azul.com/downloads/?package=jdk#zulu) (make sure you pick the right operating system) 
