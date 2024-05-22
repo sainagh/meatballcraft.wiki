@@ -34,15 +34,14 @@ Thanks to thermonuclear_minecraft_engineer for making this possible and to puddi
 1. Install [Prism Launcher](https://prismlauncher.org/) [NOTE: make sure you are using Java x64, Java x32 will error out as a JVM issue with Prism]
 2. Download and install Meatballcraft using Prism
 3. Launch the pack till main menu, and close it
-4. Install Java 22 from this [link](https://www.azul.com/downloads/?package=jdk#zulu) (make sure you pick the right operating system) 
+4. Install Java 22 from this [link](https://www.azul.com/downloads/?package=jdk#zulu) [make sure you pick the right operating system] [if you know what you are doing, JRE is harder to install but it performs better sometimes]
 5. Download this build of [Cleanroom MMC](https://github.com/CleanroomMC/Cleanroom/releases/download/0.2.1-alpha/Cleanroom-MMC-instance-0.2.1-alpha.zip)
 6. In Prism, 'Add Instance' ➜ 'Import' ➜ Cleanroom_MMC.zip
 7. Edit the instance ➜ 'Settings' ➜ 'Java Installation' ➜ set to your Java 22 path [Example directory C:/Program Files/Zulu/zulu-22/bin/java.exe].
 8. Allocate the same amount of ram for both memory settings (recommended 9000 Mb)
 9. Set Java Arguments to `-XX:+UseZGC -XX:+ZGenerational`
 10. Launch CleanroomMMC* instance once, and close it
-11. Transfer the content of Meatballcraft's .minecraft folder to cleanroom's .mincraft folder, consider using [Link Shell Extension](https://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html) for a "Junction"
-* NOTE: make sure you do not delete or overwrite the existing Cleanroom files
+11. Transfer the content of Meatballcraft's .minecraft folder to cleanroom's .mincraft folder, consider using [Link Shell Extension](https://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html) for a "Junction" [NOTE: make sure you do not delete or overwrite the existing Cleanroom files]
 12. `config/forge_early.cfg` ➜ set `INPUT_SCROLL_SPEED` to 120
 13. Disable !mixinbooter,  and configanytime mods if present (remove them from mods folder)
 14. [Optional] Change JVM arguments to the ones at the bottom of the page
