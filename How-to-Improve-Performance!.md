@@ -37,7 +37,7 @@ Thanks to thermonuclear_minecraft_engineer for making this possible and to puddi
 4. Install Java 22 from this [link](https://www.azul.com/downloads/?package=jdk#zulu) (make sure you pick the right operating system) 
 5. Download this build of [Cleanroom MMC](https://github.com/CleanroomMC/CleanroomMMC/actions/runs/9114304301)
 6. In Prism, 'Add Instance' ➜ 'Import' ➜ Cleanroom_MMC.zip
-7. Edit the instance ➜ 'Settings' ➜ 'Java Installation' ➜ set to your Java 22 path (/bin/javaw.exe).
+7. Edit the instance ➜ 'Settings' ➜ 'Java Installation' ➜ set to your Java 22 path [Example directory C:/Program Files/Zulu/zulu-22/bin/java.exe].
 8. Allocate 9000 MB for both memory settings
 9. Set Java Arguments to `-XX:+UseZGC -XX:+ZGenerational`
 10. Launch CleanroomMMC* instance once, and close it
