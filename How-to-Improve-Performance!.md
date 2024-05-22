@@ -56,7 +56,7 @@ Thanks to thermonuclear_minecraft_engineer for making this possible and to puddi
 
 # Upgrade Server to Java 22 
 
-Java 22 can also be used on servers, if you self host them!
+Java 22 can also be used on servers, if you self host them! It is possible to do with other platforms, but it will be harder than this guide!
 
 These instructions are still being tested, please provide feedback for unclear things if you try them out!
 
