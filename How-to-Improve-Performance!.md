@@ -27,7 +27,7 @@ NOTE: Curseforge applies JVM arguments to all modpacks, in some cases it can mak
 
 # Upgrade to Java 22 [a bit harder] [only from beta-0.15.2 onwards]
 
-Minecraft 1.12 runs on Java 8, which is old and slow. Upgrading to Java 22 makes it possible to get much faster loading times (almost twice as fast) and better FPS! This is done by using cleanroom MMC, a forked version of forge developed by cleanroom that works with more modern java versions!
+Minecraft 1.12 runs on Java 8, which is old and slow. Upgrading to Java 22 makes it possible to get much faster loading times (almost twice as fast) and better FPS! This is done by using Cleanroom MMC, a forked version of forge developed by the Cleanroom group that works with more modern java versions!
 
 At the moment java 22 is incompatible with MacOS, but we are working on it!
 
