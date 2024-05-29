@@ -79,4 +79,5 @@ These instructions are still being tested, please provide feedback for unclear t
 8. Start the server using `CleanroomStart.bat` on windows or execute the following start on linux
 
 This includes an example java 22 directory, change it to the one you use!
+
 `~/zulu22.30.13-ca-jdk22.0.1-linux_x64/bin/java -server -Xms2128M -Xmx6120M -Xss4M -XX:+UnlockExperimentalVMOptions -XX:+UnlockDiagnosticVMOptions -XX:+AlwaysPreTouch -XX:+DisableExplicitGC -XX:NmethodSweepActivity=1 -XX:ReservedCodeCacheSize=400M -XX:NonNMethodCodeHeapSize=12M -XX:ProfiledCodeHeapSize=194M -XX:NonProfiledCodeHeapSize=194M -XX:-DontCompileHugeMethods -XX:MaxNodeLimit=240000 -XX:NodeLimitFudgeFactor=8000 -XX:+UseVectorCmov -XX:+PerfDisableSharedMem -XX:+UseCriticalJavaThreadPriority -XX:ThreadPriorityPolicy=1 -XX:+UseFastUnorderedTimeStamps -XX:+UseZGC -XX:AllocatePrefetchStyle=1 -XX:+ZGenerational -jar cleanroom-0.2.1-alpha.jar nogui`
