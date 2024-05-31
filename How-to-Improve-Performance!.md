@@ -31,7 +31,7 @@ Minecraft 1.12 runs on Java 8, which is old and slow. Upgrading to Java 22 makes
 
 To set things up your own way, pelase follow the steps here.
 
-For a more automated setup, whith a little less configurability, you can use the [Python setup here](https://github.com/Vetpetmon/CleanroomInstallerScript)!
+For a more automated setup on Linux, you can use the [Python setup here](https://github.com/Vetpetmon/CleanroomInstallerScript)!
 
 KNOWN BUG: items may shift around your inventory. We are working on it!
 
