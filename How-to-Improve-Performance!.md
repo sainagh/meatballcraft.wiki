@@ -29,9 +29,11 @@ NOTE: Curseforge applies JVM arguments to all modpacks, in some cases it can mak
 
 Minecraft 1.12 runs on Java 8, which is old and slow. Upgrading to Java 22 makes it possible to get much faster loading times (almost twice as fast) and better FPS! This is done by using Cleanroom MMC, a forked version of forge developed by the Cleanroom group that works with more modern java versions!
 
-At the moment java 22 is incompatible with MacOS, but we are working on it!
+To set things up your own way, pelase follow the steps here.
 
-KNOWN BUG: items may shift around your inventory. We are also working on it!
+For a more automated setup, whith a little less configurability, you can use the [Python setup here](https://github.com/Vetpetmon/CleanroomInstallerScript)!
+
+KNOWN BUG: items may shift around your inventory. We are working on it!
 
 Thanks to thermonuclear_minecraft_engineer for making this possible and to puddinpopper for testing out and fine-tuning these instructions!
 
