@@ -15,6 +15,7 @@ NOTE: Curseforge applies JVM arguments to all modpacks, in some cases it can mak
 2. Go to 'Java'
 3. Set 'Maximum Memory Allocation' between 8 GB and 10 GB
 4. Copy and paste the arguments from this page (Option 1 or Option 2) into the 'JVM Arguments' field
+5. Add this JVM if you want to play in full screen `-Dorg.lwjgl.opengl.Window.undecorated=true`
 
 
 ## JVM Arguments
