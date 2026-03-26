@@ -38,15 +38,13 @@ For most single-block machines, and most multiblocks, they will stop working if 
 
 In some cases, though, you may need some sort of redstone or logic system to prevent a crafting mechanic from running continuously. The Thaumatorium and the Elven Gateway are examples of setups that may need something like this.
 
-For these systems, there are a variety of tools, listed here roughly in order of how well they perform.
-- XNet logic channels
-- Super Factory Manager logic
-- ProjectRed red alloy wire and logic gates
-- Level Emitters
-- EnderIO redstone conduits
-- Vanilla redstone
-
-With a few exceptions, machines
+For these systems, there are a variety of tools, listed here:
+- XNet logic channels [good and recommended]
+- Super Factory Manager logic [good and recommended]
+- ProjectRed red alloy wire and logic gates [good and recommended]
+- Level Emitters [medium, use only on subnets]
+- EnderIO redstone conduits [medium]
+- Vanilla redstone [Projected is better, but sometimes it comes in handy]
 
 ## Centralized VS Decentralized
 
