@@ -42,6 +42,9 @@ For these systems, there are a variety of tools, listed here roughly in order of
 - XNet logic channels
 - Super Factory Manager logic
 - ProjectRed red alloy wire and logic gates
+- Level Emitters
+- EnderIO redstone conduits
+- Vanilla redstone
 
 With a few exceptions, machines
 
