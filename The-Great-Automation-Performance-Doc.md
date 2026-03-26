@@ -46,6 +46,22 @@ For these systems, there are a variety of tools, listed here:
 - EnderIO redstone conduits [medium]
 - Vanilla redstone [Projected is better, but sometimes it comes in handy]
 
+### Mass Autocrafting
+
+If you are requesting recipes using AE2, the machines involved will only run if AE2 sends items to them. 
+
+If you have a large nested recipe going through the same machine or the same Molecular Assembler, it will be running longer. If this happens to lots of machines, you will start lagging after requesting large recipes.
+
+In general, the Meatballcraft gameplay loop favors passive setups over large autocrafts, but if you are running a large autocraft, it is a good idea to split recipes between multiple machines, so that each one runs for a shorter amount of time.
+
+### Level Maintaining
+
+In many automations, it may be useful, or even encouraged, to use the Better Level Maintainer to automatically request recipe in a subnet, effectively making it act as a passive setup.
+
+For these cases, it is generally preferable to request large batches of items in infrequent intervals.
+
+I.E. Requesting 10 Fusion Coils every 1 second is worse for TPS than requesting 100 Fusion Coils every 10 seconds.
+
 ## Centralized VS Decentralized
 
 ## Resource Transfer
