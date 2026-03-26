@@ -44,6 +44,7 @@ For these systems, there are a variety of tools, listed here:
 - ProjectRed red alloy wire and logic gates [good and recommended]
 - Level Emitters [medium, use only on subnets]
 - EnderIO redstone conduits [medium]
+- Structureducts and redstone relays [medium]
 - Vanilla redstone [Projected is better, but sometimes it comes in handy]
 
 ### Mass Autocrafting
