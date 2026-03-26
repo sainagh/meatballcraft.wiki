@@ -42,7 +42,7 @@ For these systems, there are a variety of tools, listed here:
 - XNet logic channels [good and recommended]
 - Super Factory Manager logic [good and recommended]
 - ProjectRed red alloy wire and logic gates [good and recommended]
-- Level Emitters [medium, use only on subnets]
+- Level Emitters [medium, use only on subnets, still recommended]
 - EnderIO redstone conduits [medium]
 - Structureducts and redstone relays [medium]
 - RFTools redstone blocks [medium]
