@@ -45,6 +45,7 @@ For these systems, there are a variety of tools, listed here:
 - Level Emitters [medium, use only on subnets]
 - EnderIO redstone conduits [medium]
 - Structureducts and redstone relays [medium]
+- RFTools redstone blocks [medium]
 - Vanilla redstone [Projected is better, but sometimes it comes in handy]
 
 ### Mass Autocrafting
