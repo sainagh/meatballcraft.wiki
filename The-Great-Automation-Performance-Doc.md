@@ -54,7 +54,7 @@ If you have a large nested recipe going through the same machine or the same Mol
 
 In general, the Meatballcraft gameplay loop favors passive setups over large autocrafts, but if you are running a large autocraft, it is a good idea to split recipes between multiple machines, so that each one runs for a shorter amount of time.
 
-### Level Maintaining
+### Level Maintainer Subnets
 
 In many automations, it may be useful, or even encouraged, to use the Better Level Maintainer to automatically request recipe in a subnet, effectively making it act as a passive setup. This may be the case for PackagedAuto automation, and if you want to run multiple recipes on the same machine.
 
@@ -62,7 +62,13 @@ For these cases, it is generally preferable to request large batches of items in
 
 I.E. Requesting 10 Fusion Coils every 1 second is worse for TPS than requesting 100 Fusion Coils every 10 seconds.
 
-In general, making a truly passive setup using XNet or Super Factory Manager (more info on Resource Transfer section) will be better for TPS when compared to a Lavel Maintainer subnet.
+### Passive VS Level Maintaining
+
+In many cases, making a truly passive setup using XNet or Super Factory Manager (more info on Resource Transfer section) will be better for TPS when compared to a Lavel Maintainer subnet, but in many cases Level Maintainers will help reduce machine count. 
+
+Neither option is objectively better in all cases, and it is good to use both, but a well-performing base has more passive setups than Level Maintainers.
+
+If you find yourself automating everything using Level Maintainers, it will probably become too much for your game to handle, while passive setups scale a better in terms of performnce.
 
 ## Centralized VS Decentralized
 
