@@ -22,7 +22,26 @@ If something in-game takes a lot of effort for the code to do, that task may tak
 
 The command `/spark profiler start --timeout <seconds>` will let you know the state of your TPS and MSPT. If TPS is less than 20, and if MSPT is more than 50, you are lagging.
 
-## Passive VS Autocrafting
+Just a bit of lag may be ok in some situations, but it will make gameplay less fun.
+
+## Passive & Autocrafting
+
+When a machine (or an altar, or a multiblock) is doing something (crafting, making energy) it takes more MSPT than it would if it was just sitting there.
+
+Because of this, a good rule of thumb is to not run machines for things you do not need.
+
+### Passive Machine Throttling
+
+If you have a machine running passively, it is good to make it stop after a certain amount of product has been made. 
+
+For most single-block machines, and most multiblocks, they will stop working if their outputs are full, so those are easy. Pushing into a Drawer, or using the Import Interface on a partitioned subnet are good ways to do it (more info in resource transfer section). In these cases, it is a good idea to keep your buffers small; if you do not need to store a billion Stellar Alloy, do not store a billion Stellar Alloy.
+
+In some cases, though, you may need some sort of redstone or logic system to prevent a crafting mechanic from running continuously. The Thaumatorium and the Elven Gateway are examples of setups that may need something like this.
+
+For these systems, there are a variety of tools, listed here roughly in order of how well they perform.
+- XNet logic channels
+- Super Factory Manager logic
+- ProjectRed red alloy wire and logic gates
 
 With a few exceptions, machines
 
