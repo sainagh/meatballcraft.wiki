@@ -83,9 +83,17 @@ If you find yourself automating everything using Level Maintainers, it will prob
 For the sake of this section of the document, refer to these definitions. In reality, your bases will always be a mix of both, so these definitions are intenttionally 'extreme' to show the two ends of the spectrum.
 
 - **Centralized Automation**: everything that you automate goes through your main AE2 network, which is used to route all automations to all other automations. Example: 
-1. All EMC items are handled by EMC links with storage buses; 
-2. The relevant ingots are pulled from the AE2 network into Alloy Furnaces to make alloys, which are sent to storage (drawers, danks, etc) that is accessible to the main AE2 net; 
-3. The relvant alloys are pulled from the AE2 network into Compactors to make plates, which are sent to storage (drawers, danks, etc) that is accessible to the main AE2 net;
+1. All EMC ingots are handled by a single EMC Link with a Storage Bus; 
+2. The relevant ingots are pulled from the AE2 network (using conduits, xNet, etc.) into Alloy Furnaces to make alloys, which are sent to storage (drawers, danks, etc) that is accessible to the main AE2 net; 
+3. The relvant alloys and ingots are pulled from the AE2 network (using conduits, xNet, etc.) into Compactors to make plates, which are sent to storage (drawers, danks, etc) that is accessible to the main AE2 net;
 
+- **Decentralized Automation**: only the final products of your automations go through your main AE2 network; if an item is an intermediate product, it is not sent to your main AE2 network. Example:
+1. All EMC ingots are handled by a single EMC Link with a Storage Bus; 
+2. The relavant ingots are pulled from a second separate EMC Link (using conduits, xNet, etc.) into a first set of Alloy Furnaces to make alloys, which are sent to storage (drawers, danks, etc) that is accessible to the main AE2 net; 
+3. The relevant ingots are pulled from a third separate EMC Link (using conduits, xNet, etc.) into a second set of Alloy Furnaces to make alloys, which are then pulled (using conduits, xNet, etc.) into Compactors to make plates, which are sent to storage (drawers, danks, etc) that is accessible to the main AE2 net;
 
-The general idea is that
+In the 'Centralized' example, you use one machine for each automated step, and you use lots of AE2 connections to both take items in and out of your AE2 network. In the 'Decentralized' example, you will build multiple machines to do the same thing, but you use less AE2 connections.
+
+With regards to the TPS impact of AE2, routing the same item type to and from multiple locations is less performant as opposed to routing the same item type from a single location.
+
+Because of this, if you find that an item you are storing into AE2 gets used in lots of different automations (E.G. Steel Plates are going into over 50 passive setups, including Steel SHeetmetal, and Reinforced Blast Bricks), it may be a good idea to build multiple decentralized supplies of said item for these automations (E.G. the Reinforced Blast Bricks automation gets its own Steel Plate maker, and so does the Steel Sheetmetal automation).
