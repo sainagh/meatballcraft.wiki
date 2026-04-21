@@ -32,14 +32,14 @@ To set up automations for most things in the pack, your main AE2 network will ha
 
 In terms of providing resources to external setups, these are the various options available:
 - Export interfaces [recommended, almost always the best option] (see [Resource Transfer](https://github.com/sainagh/meatballcraft/wiki/The-Great-Automation-Performance-Doc#resource-transfer) section on how to move resources between machines)
-- Proper looped subnet interaction [recommended] (see Subnetting section)
+- Proper looped subnet interaction [recommended] (see [Subnetting](https://github.com/sainagh/meatballcraft/wiki/The-Great-Automation-Performance-Doc#subnetting) section)
 - Interfaces stocking slots [useful sometimes] (see Resource Transfer section on how to move resources between machines)
 - Export buses [discouraged, generally laggy]
 
 In terms of accessing the products of a given automation, these are the various options available:
 - Storage bus on external storage [recommended] (see [Resource Storage](https://github.com/sainagh/meatballcraft/wiki/The-Great-Automation-Performance-Doc#resource-storage) section for good options)
 - Proper looped subnet interaction [recommended] (see [Subnetting](https://github.com/sainagh/meatballcraft/wiki/The-Great-Automation-Performance-Doc#subnetting) section)
-- Storage bus on external Export Interface [recommended] (see Subnetting section)
+- Storage bus on external Export Interface [recommended] (see [Subnetting](https://github.com/sainagh/meatballcraft/wiki/The-Great-Automation-Performance-Doc#subnetting) section)
 - Import interface directly in main AE2 network [discouraged, makes for a base that is hard to manage]
 - Import bus directly in main AE2 network [discouraged, laggy, makes for a base that is hard to manage]
 
