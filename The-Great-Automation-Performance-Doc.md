@@ -97,3 +97,5 @@ In the 'Centralized' example, you use one machine for each automated step, and y
 With regards to the TPS impact of AE2, routing the same item type to and from multiple locations is less performant as opposed to routing the same item type from a single location.
 
 Because of this, if you find that an item you are storing into AE2 gets used in lots of different automations (E.G. Steel Plates are going into over 50 passive setups, including Steel SHeetmetal, and Reinforced Blast Bricks), it may be a good idea to build multiple decentralized supplies of said item for these automations (E.G. the Reinforced Blast Bricks automation gets its own Steel Plate maker, and so does the Steel Sheetmetal automation).
+
+The most extreme version of this decentralization involves a base where every new item is automated starting from basic resource generation (EMC, bees, chickens, etc.). This approach has some benefits with regards to managing bottlenecks, and it can be quite useful in some cases, but doing it for everything will lead to other issues.
