@@ -72,10 +72,16 @@ Neither option is objectively better in all cases, and it is good to use both, b
 
 If you find yourself automating everything using Level Maintainers, it will probably become too much for your game to handle, while passive setups scale a better in terms of performnce.
 
-## Centralized VS Decentralized
-
 ## Resource Storage
 
 ## Resource Transfer
 
 ## Subnetting
+
+## Centralized VS Decentralized
+
+For the sake of this section of the document, refer to these definitions:
+
+- *Centralized Automation*: 
+
+The general idea is that
