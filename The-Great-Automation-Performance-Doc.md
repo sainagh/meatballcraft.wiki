@@ -31,7 +31,7 @@ In general, your base will have a main AE2 network doing most of the automation 
 To set up automations for most things in the pack, your main AE2 network will have to provide resources to automations, and have some way to access what is being produced by these automations.
 
 In terms of providing resources to external setups, these are the various options available:
-- Export interfaces [recommended, almost always the best option] (see Resource Transfer section on how to move resources between machines)
+- Export interfaces [recommended, almost always the best option] (see [Resource Transfer](https://github.com/sainagh/meatballcraft/wiki/The-Great-Automation-Performance-Doc#resource-transfer) section on how to move resources between machines)
 - Proper looped subnet interaction [recommended] (see Subnetting section)
 - Interfaces stocking slots [useful sometimes] (see Resource Transfer section on how to move resources between machines)
 - Export buses [discouraged, generally laggy]
