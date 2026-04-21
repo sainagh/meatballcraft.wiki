@@ -82,8 +82,10 @@ If you find yourself automating everything using Level Maintainers, it will prob
 
 For the sake of this section of the document, refer to these definitions. In reality, your bases will always be a mix of both, so these definitions are intenttionally 'extreme' to show the two ends of the spectrum.
 
-- *Centralized Automation*: everything that you automate goes through your main AE2 network, which is used to route all automations to all other automations. 
+- **Centralized Automation**: everything that you automate goes through your main AE2 network, which is used to route all automations to all other automations. Example: 
+1. All EMC items are handled by EMC links with storage buses; 
+2. The relevant ingots are pulled from the AE2 network into Alloy Furnaces to make alloys, which are sent to storage (drawers, danks, etc) that is accessible to the main AE2 net; 
+3. The relvant alloys are pulled from the AE2 network into Compactors to make plates, which are sent to storage (drawers, danks, etc) that is accessible to the main AE2 net;
 
--- E.G. All EMC items are stored 
 
 The general idea is that
