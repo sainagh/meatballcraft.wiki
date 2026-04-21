@@ -83,6 +83,7 @@ If you find yourself automating everything using Level Maintainers, it will prob
 For the sake of this section of the document, refer to these definitions. In reality, your bases will always be a mix of both, so these definitions are intenttionally 'extreme' to show the two ends of the spectrum.
 
 - *Centralized Automation*: everything that you automate goes through your main AE2 network, which is used to route all automations to all other automations. 
+
 -- E.G. All EMC items are stored 
 
 The general idea is that
