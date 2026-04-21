@@ -24,6 +24,25 @@ The command `/spark profiler start --timeout <seconds>` will let you know the st
 
 Just a bit of lag may be ok in some situations, but it will make gameplay less fun.
 
+## Applied Energistics
+
+In general, your base will have a main AE2 network doing most of the automation management; this is where you will setup your autocrafting, and most of your storage will be accessible to this AE2 network.
+
+To set up automations for most things in the pack, your main AE2 network will have to provide resources to automations, and have some way to access what is being produced by these automations.
+
+In terms of providing resources to external setups, these are the various options available, listed in order of performance:
+- Export interfaces [recommended, almost always the best option]
+- Interfaces stocking slots [useful sometimes]
+- Export buses [discouraged, generally laggy]
+
+In terms of accessing the products of a given automation, these are the various options available:
+- Proper looped subnet interaction [recommended] (see Subnetting section)
+- Storage bus on Export Interface [recommended] (see Subnetting section)
+- Storage bus on external storage [recommended] (see Resource Storage section for good options)
+- Import interface directly in main AE2 network [discouraged, makes for a base that is hard to manage]
+- Import bus directly in main AE2 network [discouraged, laggy, makes for a base that is hard to manage]
+
+
 ## Passive & Autocrafting
 
 When a machine (or an altar, or a multiblock) is doing something (crafting, making energy) it takes more MSPT than it would if it was just sitting there.
