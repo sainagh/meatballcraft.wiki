@@ -42,7 +42,7 @@ For these systems, there are a variety of tools, listed here:
 - XNet logic channels [good and recommended]
 - Super Factory Manager logic [good and recommended]
 - ProjectRed red alloy wire and logic gates [good and recommended]
-- Level Emitters [medium, use only on subnets, still recommended]
+- Level Emitters [medium, never attach to your main AE2 network, still recommended]
 - EnderIO redstone conduits [medium]
 - Structureducts and redstone relays [medium]
 - RFTools redstone blocks [medium]
@@ -80,8 +80,9 @@ If you find yourself automating everything using Level Maintainers, it will prob
 
 ## Centralized VS Decentralized
 
-For the sake of this section of the document, refer to these definitions:
+For the sake of this section of the document, refer to these definitions. In reality, your bases will always be a mix of both, so these definitions are intenttionally 'extreme' to show the two ends of the spectrum.
 
-- *Centralized Automation*: 
+- *Centralized Automation*: everything that you automate goes through your main AE2 network, which is used to route all automations to all other automations. 
+-- E.G. All EMC items are stored 
 
 The general idea is that
