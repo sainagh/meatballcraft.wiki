@@ -97,7 +97,55 @@ If you find yourself automating everything using Level Maintainers, it will prob
 
 ## Resource Storage
 
+### Misc Items and Fluids
+
+For 'random' items and fluids that are not automated passively, using unpartitioned cells in yout main AE2 network is more than enough. 
+
+As a rule of thumb, if you are doing big autocrafting requests, you want lots of spare cells to ensure that there will be enough space for all intermediate items, otherwise they may be deleted. This will not be relevant unless you explicitly decide to play by autocrafting as many things as possible, and for some endgame cases.
+
+### Passive Items and Fluids
+
+No matter the tools you use in your automation, the recommended way is to send your final products (and byproducts if any exist) into some type of storage, where a storage bus from your main AE2 network can be placed (or where you can set up a proper subnet connection).
+
+To store items and fluids coming from passive automation, these are the available options:
+- Subnet with partitioned Cells inside ME Drives, with a proper looped subnet interaction [best and recommended] (see [Subnetting](https://github.com/sainagh/meatballcraft/wiki/The-Great-Automation-Performance-Doc#subnetting) section)
+- Subnet with partitioned Cells inside ME Drives, with an export interface, and a storage bus from main [recommended for large subnets handling over 63 items] (see [Subnetting](https://github.com/sainagh/meatballcraft/wiki/The-Great-Automation-Performance-Doc#subnetting) section)
+- A drawer wall with a storage bus from main [medium performance, better if less than 25 drawers are involved]
+- Output Buses and Hatches of Modular Machinery Multiblocks, with a storage bus from main  [more performant than a drawer wall, but in many cases you may want to store more than a hatch worth of capacity]
+- A dank with a storage bus from main [a bit less performant than a large drawer wall]
+- Chests / crates / shulker boxes [in almost all cases please don't, but it may come in handy to buffer NBT items like Celestial Crystals depending on your automation method]
+
+### Energy
+
+To store energy, you always want to use the largest possible storage method you can afford at your progression stage (a Draconic Energy Orb), and you want to treat it as your sole centralized battery.
+
+All energy coming from generators should be routed inside this centralized battery. 
+
+All energy required for machines should come from this centralized battery.
+
+To handle the input and output to and from your centralized batter, two separate Flux Networks are strongly recommended. (see [Resource Transfer](https://github.com/sainagh/meatballcraft/wiki/The-Great-Automation-Performance-Doc#resource-transfer) section for more detail on efficient machine and generator connections)
+
 ## Resource Transfer
+
+
+### Energy
+
+For all energy transfer that goes through your centralized battery, two separate Flux Networks are the most effective way to handle things.
+
+One Flux Network sends all power from the generators to the centralized battery. The other Flux Network sends all power from the centralized battery to all machines.
+
+All of your energy generators should feed their power (directly or indirectly) to your centralized storage through Flux Plugs. In general you should limit the number of Plugs you use, so if you have multiple generators in teh same area, wire them together before connecting a Plug. Just make sure whatever intermediate cabling you use can keep up with your production.
+
+When it comes to powering machines and logistics, you also should try to limit the number of flux points you use. A general rule of thumb would be to use a Plux Point every 50 machines. Depending on your progression stage, this may be hard, but it should be relatively easy to achieve the futher you progress.
+
+To transfer energy between a Flux Point and your machines (or between your generators and a Flux Plug), these are the available options:
+- Draconic evolution Transcreivers and Relays [great for performance, very easy to use, transfer rate may be too small in some cases]
+- Cryo-Stabilized Fluxducts [great for performance, great for transfer rate]
+- Energy Conduits [good for performance, terrible if bundled with other conduits, later tiers have better transfer rates]
+- Xnet [good for performance, but in most cases you do not want to 'waste' a channel on energy transfer]
+- Other Fluxducts [OK for performance]
+- Actually Additions Lasers [OK for performance]
+
 
 ## Subnetting
 
