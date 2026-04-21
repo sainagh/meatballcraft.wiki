@@ -127,6 +127,41 @@ To handle the input and output to and from your centralized batter, two separate
 
 ## Resource Transfer
 
+### Items
+
+For your passive automation contraptions (and for some autocrafting setups too), these are the available options that transfer items:
+- Super Factory Manager [great performance, great speed]
+- XNet [great performance, great speed]
+- Modular Routers [great performance, ok speed]
+- Import and Export Interface with Push and Pull Cards [great performance, great speed]
+- Conduits [good performance, terrible if bundled with other conduits, ok speed]
+- Actually Additions Item Lasers [good performance, good speed]
+- Thermal Expansion Auto-Push and Auto-Pull [good performance, but even conduits perform better, good speed]
+- Itemducts [ok performance, terrible if more than 3 machines are connected, good speed]
+- EnderIO Auto-Push and Auto-Pull [ok performance, ok speed]
+- Integrated Dynamics [ok performance, terrible if refresh rate is high, great speed]
+- Nuclearcraft Auto-Push [bad performance, good speed]
+- Tech Reborn Auto-push and Auto-Pull [bad performance, good speed]
+- Buildcraft pipes [bad performance, bad speed]
+- Tesslocators [terrible performance, great speed]
+
+
+### Fluids
+
+For your passive automation contraptions (and for some autocrafting setups too), these are the available options that transfer fluids:
+- Super Factory Manager [great performance, great speed]
+- XNet [great performance, great speed]
+- Import and Export Interface with Push and Pull Cards [great performance, great speed]
+- Actually Additions Fluid Lasers [good performance, great speed]
+- Conduits [good performance, terrible if bundled with other conduits, ok speed]
+- Thermal Expansion Auto-Push and Auto-Pull [good performance, but even conduits perform better, good speed]
+- EnderIO Auto-Push and Auto-Pull [ok performance, ok speed]
+- Integrated Dynamics [ok performance, terrible if refresh rate is high, great speed]
+- Fluiducts [bad performance, good speed]
+- Nuclearcraft Auto-Push [bad performance, good speed]
+- Tech Reborn Auto-push and Auto-Pull [bad performance, good speed]
+- Buildcraft pipes [bad performance, bad speed]
+- Tesslocators [terrible performance, great speed]
 
 ### Energy
 
@@ -139,9 +174,9 @@ All of your energy generators should feed their power (directly or indirectly) t
 When it comes to powering machines and logistics, you also should try to limit the number of flux points you use. A general rule of thumb would be to use a Plux Point every 50 machines. Depending on your progression stage, this may be hard, but it should be relatively easy to achieve the futher you progress.
 
 To transfer energy between a Flux Point and your machines (or between your generators and a Flux Plug), these are the available options:
-- Draconic evolution Transcreivers and Relays [great for performance, very easy to use, transfer rate may be too small in some cases]
-- Cryo-Stabilized Fluxducts [great for performance, great for transfer rate]
-- Energy Conduits [good for performance, terrible if bundled with other conduits, later tiers have better transfer rates]
+- Draconic evolution Transcreivers and Relays [great performance, very easy to use, transfer rate may be too small in some cases]
+- Cryo-Stabilized Fluxducts [great performance, great transfer rate]
+- Energy Conduits [good performance, terrible if bundled with other conduits, later tiers have great transfer rates]
 - Xnet [good for performance, but in most cases you do not want to 'waste' a channel on energy transfer]
 - Other Fluxducts [OK for performance]
 - Actually Additions Lasers [OK for performance]
