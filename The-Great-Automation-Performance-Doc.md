@@ -37,7 +37,7 @@ In terms of providing resources to external setups, these are the various option
 - Export buses [discouraged, generally laggy]
 
 In terms of accessing the products of a given automation, these are the various options available:
-- Storage bus on external storage [recommended] (see Resource Storage section for good options)
+- Storage bus on external storage [recommended] (see [Resource Storage](https://github.com/sainagh/meatballcraft/wiki/The-Great-Automation-Performance-Doc#resource-storage) section for good options)
 - Proper looped subnet interaction [recommended] (see [Subnetting](https://github.com/sainagh/meatballcraft/wiki/The-Great-Automation-Performance-Doc#subnetting) section)
 - Storage bus on external Export Interface [recommended] (see Subnetting section)
 - Import interface directly in main AE2 network [discouraged, makes for a base that is hard to manage]
