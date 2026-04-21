@@ -81,7 +81,7 @@ In general, the Meatballcraft gameplay loop favors passive setups over large aut
 
 ### Level Maintainer Subnets
 
-In many automations, it may be useful, or even encouraged, to use the Better Level Maintainer to automatically request recipe in a subnet (see [Subnetting](https://github.com/sainagh/meatballcraft/wiki/The-Great-Automation-Performance-Doc#subnetting) section ways to make this subnet interact with your main network efficiently), effectively making it act as a passive setup. This may be the case for PackagedAuto automation, and if you want to run multiple recipes on the same machine.
+In many automations, it may be useful, or even encouraged, to use the Better Level Maintainer to automatically request recipe in a subnet (see [Subnetting](https://github.com/sainagh/meatballcraft/wiki/The-Great-Automation-Performance-Doc#subnetting) section for ways to make this subnet interact with your main network efficiently), effectively making it act as a passive setup. This may be the case for PackagedAuto automation, and if you want to run multiple recipes on the same machine.
 
 For these cases, it is generally preferable to request large batches of items in infrequent intervals.
 
