@@ -38,8 +38,8 @@ In terms of providing resources to external setups, these are the various option
 
 In terms of accessing the products of a given automation, these are the various options available:
 - Storage bus on external storage [recommended] (see Resource Storage section for good options)
-- Proper looped subnet interaction [recommended] (see Subnetting section)
-- Storage bus on Export Interface [recommended] (see Subnetting section)
+- Proper looped subnet interaction [recommended] (see [Subnetting](https://github.com/sainagh/meatballcraft/wiki/The-Great-Automation-Performance-Doc#subnetting) section)
+- Storage bus on external Export Interface [recommended] (see Subnetting section)
 - Import interface directly in main AE2 network [discouraged, makes for a base that is hard to manage]
 - Import bus directly in main AE2 network [discouraged, laggy, makes for a base that is hard to manage]
 
@@ -89,7 +89,7 @@ I.E. Requesting 10 Fusion Coils every 1 second is worse for TPS than requesting 
 
 ### Passive VS Level Maintaining
 
-In many cases, making a truly passive setup using XNet or Super Factory Manager (more info on Resource Transfer section) will be better for TPS when compared to a Lavel Maintainer subnet, but in many cases Level Maintainers will help reduce machine count. 
+In many cases, making a truly passive setup using XNet or Super Factory Manager (more info on [Resource Transfer](https://github.com/sainagh/meatballcraft/wiki/The-Great-Automation-Performance-Doc#resource-transfer) section) will be better for TPS when compared to a Lavel Maintainer subnet, but in many cases Level Maintainers will help reduce machine count. 
 
 Neither option is objectively better in all cases, and it is good to use both, but a well-performing base has more passive setups than Level Maintainers.
 
