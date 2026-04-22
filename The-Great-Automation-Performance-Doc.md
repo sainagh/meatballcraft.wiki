@@ -129,6 +129,10 @@ To handle the input and output to and from your centralized batter, two separate
 
 ### Items
 
+Regardless of the method you use, a general rule of thumb is that moving large batches of resources infrequently is better for TPS than moving small batches of resources frequently. This is particularly relevant for XNet, SFM, and Export/Import Interfaces.
+
+I.E. Moving 4 stacks of coal every 4 seconds is better than moving 1 stack of coal every second.
+
 For your passive automation contraptions (and for some autocrafting setups too), these are the available options that transfer items:
 - Super Factory Manager [great performance, great speed]
 - XNet [great performance, great speed]
@@ -147,6 +151,10 @@ For your passive automation contraptions (and for some autocrafting setups too),
 
 
 ### Fluids
+
+Regardless of the method you use, a general rule of thumb is that moving large batches of resources infrequently is better for TPS than moving small batches of resources frequently. This is particularly relevant for XNet, SFM, and Export/Import Interfaces.
+
+I.E. Moving 4 buckets of lave every 4 seconds is better than moving 1 bucket of lava every second.
 
 For your passive automation contraptions (and for some autocrafting setups too), these are the available options that transfer fluids:
 - Super Factory Manager [great performance, great speed]
