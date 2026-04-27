@@ -189,6 +189,50 @@ To transfer energy between a Flux Point and your machines (or between your gener
 - Other Fluxducts [OK for performance]
 - Actually Additions Lasers [OK for performance]
 
+## Resource Processing
+
+This section lists general practices with regards to automated processing steps, including anything that is broadly referred as a 'machine'.
+
+### Single-Block Machines
+
+These are probably the simplest machines to talk about. For many cases, recipes are exclusive to specific machines; for those, the decision has been made for you :)
+
+For cases where a recipe has both a single-block version, and a Modular Machinery multiblock version, the modular machinery version is always more performant. In these cases, the multiblock version will also be faster (and sometimes cheaper), so once you unlock a fast multiblock, it will also improve your performance.
+
+For cases where you can choose between multiple mods' machines for the same type of crafting mechanic, you can refer to the following:
+- Nuclearcraft [great performance, great speed]
+- Thermal Expansion [great performance, good speed]
+- EnderIO [great performance, ok speed]
+- Tech Reborn [bad performance, great speed]
+
+### Multiblocks
+
+This a very easy section, because most recipes involving multiblocks are exclusive to a single multiblock.
+
+Modular Machinery Community Edition is extremely well-performant. 
+
+### Crafting Table
+
+For autocrafting, molecular assemblers and LazyAe2 are quite well performant on their own. 
+
+To passively automate crafting recipes, or to autocraft recursive recipes, here are the options:
+- AE2 Crafter on a subnet [great performance, good to great speed depending on upgrades]
+- RFTools Crafter [good performance, great speed]
+- Sequential Fabricator [good performance, great speed]
+
+### Extended Crafting
+
+There are a few ways to passively automate extended crafting, listed here:
+- Packaging provider level maintainer subnet [best performance, good speed, only available for late game]
+- Packager/unpackager level maintainer subnet [good performance, good speed]
+- Packager/unpackager combined with item stransfer [good performance, high speed if you are using a high speed option like SFM]
+- Automation Interface using Import and Export interfaces [good performance, very slow]
+
+### In-World Crafting
+
+In-world crafting refers to mechanics that involve doing things in the Minecraft world, like placing blocks, dropping items, clicking things, etc.
+
+As a rule of thumb, you want some sort of throttling to your in-world setups (see [Passive Throttling]())
 
 ## Subnetting
 
