@@ -232,7 +232,29 @@ There are a few ways to passively automate extended crafting, listed here:
 
 In-world crafting refers to mechanics that involve doing things in the Minecraft world, like placing blocks, dropping items, clicking things, etc.
 
-As a rule of thumb, you want some sort of throttling to your in-world setups (see [Passive Throttling]())
+As a rule of thumb, you want some sort of throttling to your in-world setups, see [Passive mechine Throttling](https://github.com/sainagh/meatballcraft/wiki/The-Great-Automation-Performance-Doc#passive-machine-throttling) section for tips on the available options.
+
+Here are the options for automated clicking (left or right):
+- Mechanical User [great performance, single block]
+- Mechanical User with Ender Porcupine [great performance, multiple blocks, slow]
+- Integrated Dynamics [good performance, can get bad if bad practices are used]
+- 
+
+Here are the options for block placements:
+- Mechanical User [great performance, single block]
+- Mechanical User with Ender Porcupine [great performance, multiple blocks, slow]
+- Actually Additions Block Placer [great performance, single block]
+- Phantom Placer [good performance, single block]
+- RFTools Builder with shape card [ok performance, very fast for multiple blocks]
+
+Here are the options for fluid placements:
+- Actually Additions Fluid Placer [great performance, single block]
+- Mechanical User with bucket [good performance, single block, requires extra logistics]
+- Mechanical User with Ender Porcupine [good performance, multiple blocks, slow, requires extra logistics]
+
+Here are the options for breaking blocks:
+- Block breaker
+- RFTools Builder with quarry card [ok performance, very fast for multiple blocks]
 
 ## Subnetting
 
