@@ -65,9 +65,9 @@ For these systems, there are a variety of tools, listed here:
 - XNet logic channels [good and recommended]
 - Super Factory Manager logic [good and recommended]
 - ProjectRed red alloy wire and logic gates [good and recommended]
+- Structureducts and redstone relays [good]
 - Level Emitters [medium, never attach to your main AE2 network, still recommended]
 - EnderIO redstone conduits [medium]
-- Structureducts and redstone relays [medium]
 - RFTools redstone blocks [medium]
 - Vanilla redstone [Projected is better, but sometimes it comes in handy]
 
