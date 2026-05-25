@@ -160,7 +160,7 @@ For your passive automation contraptions (and for some autocrafting setups too),
 - Super Factory Manager [great performance, great speed]
 - XNet [great performance, great speed]
 - Import and Export Interface with Push and Pull Cards [great performance, great speed]
-- Actually Additions Fluid Lasers [good performance, great speed]
+- Actually Additions Fluid Lasers [good performance, great speed, bad if interacting with drawer controllers]
 - Conduits [good performance, terrible if bundled with other conduits, ok speed]
 - Thermal Expansion Auto-Push and Auto-Pull [good performance, but even conduits perform better, good speed]
 - EnderIO Auto-Push and Auto-Pull [ok performance, ok speed]
