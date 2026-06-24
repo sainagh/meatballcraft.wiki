@@ -258,6 +258,8 @@ Here are the options for breaking blocks:
 
 ## Subnetting
 
+'Subnetting' refers to the idea of using multiple AE2 networks to manage your automations. For this section, 
+
 ## Centralized VS Decentralized
 
 For the sake of this section of the document, refer to these definitions. In reality, your bases will always be a mix of both, so these definitions are intenttionally 'extreme' to show the two ends of the spectrum.
