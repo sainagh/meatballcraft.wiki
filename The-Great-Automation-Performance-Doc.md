@@ -209,7 +209,9 @@ For cases where you can choose between multiple mods' machines for the same type
 
 This a very easy section, because most recipes involving multiblocks are exclusive to a single multiblock.
 
-Modular Machinery Community Edition is extremely well-performant. 
+Modular Machinery Community Edition is extremely well-performant, so what matters more is how you manage your resource transfer.
+
+For items, most multiblocks accept regular and singularity hatches. In general, for cases where you want to transfer a lot of items infrequently (like when using export interfaces), singularity hatches can be very useful. Just be careful that they store a lot more items, 2.1 billion, so you may want to implement some sort of throttling mechanism.
 
 ### Crafting Table
 
