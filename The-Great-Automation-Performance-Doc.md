@@ -32,18 +32,18 @@ To set up automations for most things in the pack, your main AE2 network will ha
 
 In terms of providing resources to external setups, these are the various options available:
 - Export interfaces [recommended, almost always the best option] (see [Resource Transfer](https://github.com/sainagh/meatballcraft/wiki/The-Great-Automation-Performance-Doc#resource-transfer) section on how to move resources between machines)
-- Proper looped subnet interaction [recommended] (see [Subnetting](https://github.com/sainagh/meatballcraft/wiki/The-Great-Automation-Performance-Doc#subnetting) section)
+- Subnet using proxies [recommended] (see [Subnetting](https://github.com/sainagh/meatballcraft/wiki/The-Great-Automation-Performance-Doc#subnetting) section)
 - Interfaces stocking slots [useful sometimes] (see Resource Transfer section on how to move resources between machines)
 - Export buses [discouraged, generally laggy]
 
 In terms of accessing the products of a given automation, these are the various options available:
 - Storage bus on external storage [recommended] (see [Resource Storage](https://github.com/sainagh/meatballcraft/wiki/The-Great-Automation-Performance-Doc#resource-storage) section for good options)
-- Proper looped subnet interaction [recommended] (see [Subnetting](https://github.com/sainagh/meatballcraft/wiki/The-Great-Automation-Performance-Doc#subnetting) section)
+- Subnet using proxies [recommended] (see [Subnetting](https://github.com/sainagh/meatballcraft/wiki/The-Great-Automation-Performance-Doc#subnetting) section)
 - Storage bus on external Export Interface [recommended] (see [Subnetting](https://github.com/sainagh/meatballcraft/wiki/The-Great-Automation-Performance-Doc#subnetting) section)
 - Import interface directly in main AE2 network [discouraged, makes for a base that is hard to manage]
 - Import bus directly in main AE2 network [discouraged, laggy, makes for a base that is hard to manage]
 
-In a 'perfectly optimized' world, your AE2 network would expose automation resources solely using export interfaces and proper looped subnet interactions, and it would access automation results using storage buses and proper looped subnet interactions.
+In a 'perfectly optimized' world, your AE2 network would expose automation resources solely using export interfaces and subnet sroxies, and it would access automation results using storage buses and subnet proxies.
 
 In reality, there are cases where all the other available tools will be quite useful, but if you find yourself handling everything using Export Buses and Import Buses, maybe it is time to start looking into Export Interfaces and Import Interfaces.
 
@@ -108,7 +108,7 @@ As a rule of thumb, if you are doing big autocrafting requests, you want lots of
 No matter the tools you use in your automation, the recommended way is to send your final products (and byproducts if any exist) into some type of storage, where a storage bus from your main AE2 network can be placed (or where you can set up a proper subnet connection).
 
 To store items and fluids coming from passive automation, these are the available options:
-- Subnet with partitioned Cells inside ME Drives, with a proper looped subnet interaction [best and recommended] (see [Subnetting](https://github.com/sainagh/meatballcraft/wiki/The-Great-Automation-Performance-Doc#subnetting) section)
+- Subnet with partitioned Cells inside ME Drives, with a Subnet Proxy setup [best and recommended] (see [Subnetting](https://github.com/sainagh/meatballcraft/wiki/The-Great-Automation-Performance-Doc#subnetting) section)
 - Subnet with partitioned Cells inside ME Drives, with an export interface, and a storage bus from main [recommended for large subnets handling over 63 items] (see [Subnetting](https://github.com/sainagh/meatballcraft/wiki/The-Great-Automation-Performance-Doc#subnetting) section)
 - A drawer wall with a storage bus from main [medium performance, better if less than 25 drawers are involved]
 - Output Buses and Hatches of Modular Machinery Multiblocks, with a storage bus from main  [more performant than a drawer wall, but in many cases you may want to store more than a hatch worth of capacity]
@@ -263,7 +263,14 @@ Subnets can be good for the following purpose:
 - Passive extended crafting
 - Passive crafting table setups
 - Storage alternatives to drawer walls
-- Logistics alternative to contraptions using logic (like xNet or SFM)
+- Logistics using logic through level emitters (as an alternative to xNet or SFM)
+- Level maintainer setups
+
+In normal AE2, resources are shared between subnets and the main net through interfaces and storage buses. This way is discouraged in Meatballcraft, as it is laggier than the alternatives. Here, there are two main ways to set up subnet interactions:
+1. Subnet proxies are one-way connections that share resources (items, fluids, essentia) from the 'back' proxy to the 'front' proxy. Cards can be used to make the connection bidirectional, or you can set up two pairs of proxies if it makes things clearer for you.
+2. Export interfaces with a large buffer, and a low polling rate can be an effective way to share resources to be stored in large amounts
+
+Depending on your needs, either of these options are good, although in general passive automations with export interfaces may run longer than their subnet proxy counterpart, because item storage will take longer to fill up.
 
 ## Centralized VS Decentralized
 
