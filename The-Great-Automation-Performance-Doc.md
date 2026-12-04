@@ -238,7 +238,6 @@ Here are the options for automated clicking (left or right):
 - Mechanical User [great performance, single block]
 - Mechanical User with Ender Porcupine [great performance, multiple blocks, slow]
 - Integrated Dynamics [good performance, can get bad if bad practices are used]
-- 
 
 Here are the options for block placements:
 - Mechanical User [great performance, single block]
@@ -258,11 +257,17 @@ Here are the options for breaking blocks:
 
 ## Subnetting
 
-'Subnetting' refers to the idea of using multiple AE2 networks to manage your automations. For this section, 
+'Subnetting' refers to the idea of using multiple AE2 networks to manage your automations. For this section, 'main net' refers to the large AE2 setup you use to run your base, while 'subnets' are all smaller AE2 setups you use to manage individual automations or groups of automations.
+
+Subnets can be good for the following purpose:
+- Passive extended crafting
+- Passive crafting table setups
+- Storage alternatives to drawer walls
+- Logistics alternative to contraptions using logic (like xNet or SFM)
 
 ## Centralized VS Decentralized
 
-For the sake of this section of the document, refer to these definitions. In reality, your bases will always be a mix of both, so these definitions are intenttionally 'extreme' to show the two ends of the spectrum.
+For the sake of this section of the document, refer to these definitions. These definitions are intenttionally 'extreme' to show the two ends of the spectrum. In reality, your bases will always be a mix of both centralization and decentralization. 
 
 - **Centralized Automation**: everything that you automate goes through your main AE2 network, which is used to route all automations to all other automations. Example: 
 1. All EMC ingots are handled by a single EMC Link with a Storage Bus; 
